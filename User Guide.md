@@ -1,18 +1,18 @@
 # Get Started with Sync
 ## Download & Install Sync
 ### Install Sync on Windows
-1. [Download the installation file](https://github.com/XJWX89/thor-sync.electron/releases)
+1. [Download the installation file](https://github.com/vechain/thor-sync.electron/releases)
 2. If prompted, click **Run** or **Save**.
 3. Open the file called "Sync.exe"
 4. Follow the steps to install
 
 ### Install Sync on Mac
-1. [Download the installation file](https://github.com/XJWX89/thor-sync.electron/releases)
+1. [Download the installation file](https://github.com/vechain/thor-sync.electron/releases)
 2. Open the file called "Sync.dmg"
 3. Drag Sync to the application folder 
 
 ### Install Sync on Linux
-1. [Download the installation file]()
+1. [Download the installation file](https://github.com/vechain/thor-sync.electron/releases)
 2. Open the package, click **OK**
 3. Click **install package** 
 
@@ -141,7 +141,7 @@ Sync is not an ordinary browser. With sync, it's easy to get to websites but als
      3. Input the name which you would like to name the shortcut
      4. Click **SAVE** to finished the editing.
     
-#  Interact with DApps ****
+#  Interact with DApps 
 When you are going to interact with a DApp,  Once the DApp sends the signing request to sync, it will automatically pop-up a signing window and request you to sign the transaction/content. when the signing details are popped-up, it will show clauses/contents which you need to sign. 
 
 
@@ -175,4 +175,69 @@ The certificate is a message signing based mechanism which can easily provide  y
 4. Input wallet's password
 5. Click **SIGN**
 
+# Activity 
+You can view all signed activity for your transactions and certificates, you can also reveal the transaction in an DApp or built-in explorer(Insight).
 
+##  Activity Overview
+1. At top right ,click  <img src="Images/activity.png"  height = "20px" align=center /> or <img src="Images/activity-sending.png"  height = "20px" align=center />
+2. The list will show all the signed transaction and certificates
+
+
+## Reverted Transaction  
+ When the transaction is reverted , it will be shown <img src="Images/reverted.png"  height = "20px" align=center /> next to transaction status.  There are many reasons may cause the transaction reverted. if the reverted is shown, please check the transaction you sent.
+ 
+## Transaction Status 
+There are 4 status of transaction :
+1. **Sending** <img src="Images/sending.png"  height = "20px" align=center />
+  : After signing a transaction , sync will send the signed transaction to node. if the transaction can not be send , you can click  <img src="Images/retry.png"  height = "20px" align=center /> to resend. 
+2. **Confirming** <img src="Images/confirming.png"  height = "20px" align=center /> : The transaction is confirming. stage.
+3. **Confirmed** <img src="Images/confirmed.png"  height = "20px" align=center /> : The transaction is confirmed.
+4. **Error** <img src="Images/error.png"  height = "20px" align=center />  :  The transaction is expired, can not be resend. 
+
+
+##  Reveal Transaction 
+1. **In DApp** 
+    1. At top right ,click  <img src="Images/activity.png"  height = "20px" align=center /> or <img src="Images/activity-sending.png"  height = "20px" align=center />
+    2. Click the transaction which you would like to overview
+    3. Click  <img src="Images/link.png"  height = "20px" align=center />  to reveal transaction
+
+> Only if the DApp provides the link to check the transaction, otherwise,  you can check it in insight.
+
+2. **In Insight**
+    1. At top right ,click  <img src="Images/activity.png"  height = "20px" align=center /> or <img src="Images/activity-sending.png"  height = "20px" align=center />
+    2. Click the transaction which you would like to overview
+    3. Click  <img src="Images/content-copy.png"  height = "20px" align=center /> ,It will open the insight to query the transaction
+
+# Update Sync
+Sync releases updates from time to time. Install the update version for feature, security fixes and improved software  stability.Sync can automatically update when a new version is release. 
+
+## Update Manually ****
+1. At top right in home page, click setting
+2. Find the row named **Check update** , Click **CHECK**  on the right side.
+
+# Privacy
+Before signing any transaction, Sync will not provide wallet list to any DApps , only provide the address which is confirmed by you.
+
+when the transaction is signed , You are sharing your identity which allows the app to see any public information relate to your Address, including balance connected to it . 
+
+# Report an Issue 
+Whether you've found an issue in with sync , here's how to report an issue.Thanks a ton for helping make Sync better!
+
+## Go to our issue tracker on GitHub ******
+1. At top right in home page, click setting
+2. Find the row named **Report an issue** , Click **Open**  on the right side.
+3. It will be redirect to Github login page
+4. Login to Github / register an account
+5. Filled-in the issue template 
+6. Click  **Submit new issue**
+
+
+
+
+#  Keyboard Shortcuts
+## Open a New Tab
+Windows : **Ctrl + T**
+MacOS : **⌘ + T**
+## Close Tab
+Windows : **Ctrl + W**
+ MacOS : **⌘ + W**
