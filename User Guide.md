@@ -1,13 +1,13 @@
 # Get Started with Sync
 ## Download & Install Sync
 ### Install Sync on Windows
-1. [Download the installation file]()
+1. [Download the installation file](https://github.com/XJWX89/thor-sync.electron/releases)
 2. If prompted, click **Run** or **Save**.
 3. Open the file called "Sync.exe"
 4. Follow the steps to install
 
 ### Install Sync on Mac
-1. [Download the installation file]()
+1. [Download the installation file](https://github.com/XJWX89/thor-sync.electron/releases)
 2. Open the file called "Sync.dmg"
 3. Drag Sync to the application folder 
 
@@ -64,8 +64,8 @@ You can change your wallet's name and password after wallet's password verified.
 
 
 
-# Browse the dAPPs/Web
-Sync is not an ordinary browser. With sync, it's easy to get to websites but also decentralize application (dAPPs). Once the Sync is opened, it will automatically connect to the built-in node.  
+# Browse the DApps/Web
+Sync is not an ordinary browser. With sync, it's easy to get to websites but also decentralize application (DApps). Once the Sync is opened, it will automatically connect to the built-in node.  
 
 ## Choose the Network and Node 
 ### Connect to Built-in Node
@@ -115,7 +115,7 @@ Sync is not an ordinary browser. With sync, it's easy to get to websites but als
  3. **Red** <img src="Images/outOfSync.png"  height = "16px" align=center />:  The node is out of sync 
 
 ## Go to APPs or Websites
-1. At the top center, input the website/dAPPS name or URL in the address bar
+1. At the top center, input the website/DAppS name or URL in the address bar
 ![addressBa](Images/addressBar.png)
 2. Pick a suggestion/recently visited, or press Return/Enter to go directly to the address you typed.
 
@@ -126,7 +126,7 @@ Sync is not an ordinary browser. With sync, it's easy to get to websites but als
     2. Click <img src="Images/addShortcut.png"  height = "20px" align=center />**Add shortcut**" to confirm.If you want to dismiss the action, you can click anywhere to cancel the action
 
 * Remove shortcut
-    1. In dAPP/website
+    1. In DApp/website
         1. At right of the address bar , Click <img src="Images/removeShortcut.png"  height = "20px" align=center />
         2. Click <img src="Images/removeShortcut.png"  height = "20px" align=center />**Remove shortcut**" to confirm.If you want to cancel, you can click anywhere to cancel the action
 
@@ -141,3 +141,38 @@ Sync is not an ordinary browser. With sync, it's easy to get to websites but als
      3. Input the name which you would like to name the shortcut
      4. Click **SAVE** to finished the editing.
     
+#  Interact with DApps ****
+When you are going to interact with a DApp,  Once the DApp sends the signing request to sync, it will automatically pop-up a signing window and request you to sign the transaction/content. when the signing details are popped-up, it will show clauses/contents which you need to sign. 
+
+
+Summary - it summarize the purpose of  transaction
+Description - it describe the purpose of  clauses
+
+There are two different type of interaction :
+1. blockchain-wise action:  once the transaction is signed , it will be broadcast to blockchain 
+2. signing-wise  : it will not show on blockchain , therefore, i does not cost any token . 
+
+
+>**1.** All the signed transaction/certificate are stored in local, therefore, it only shows the transaction/content which is the same computer as you signed the transaction.
+
+>**2.** Before signing a transaction or signing a certificate, you need to create or import a wallet first
+
+## Signing a Transaction
+For signing a transaction ,on the left column, it will show the transaction summary ;number of clauses; the description of each clause. For the right column ,you can choose which wallet is going to sign the transaction and also  transaction priority.
+
+1. Review the content which is send by DApp
+2. Choose a wallet to sign the transaction
+3. Modify the priority if needed 
+4. Input wallet's password
+5. Click **SIGN**
+
+## Signing a Certificate
+The certificate is a message signing based mechanism which can easily provide  your identification or you to agree to your terms or agreements  to the app.
+
+1. Check the type of certificate(<img src="Images/cer-identification.png"  height = "20px" align=center /> / <img src="Images/cer-agreement.png"  height = "20px" align=center />)
+2. Review the content which is send by DApp
+3. Choose a wallet to sign the certificate
+4. Input wallet's password
+5. Click **SIGN**
+
+
