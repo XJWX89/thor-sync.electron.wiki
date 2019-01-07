@@ -1,4 +1,4 @@
-You can view all signed Activities for your transactions and certificates, you can also reveal the transaction in an DApp or built-in explorer(Insight).
+You can view Activities of your signed transactions and certificates, you can also reveal the transaction in an DApp or Insight.
 
 ##  Activities Overview
 1. At top right ,click  <img src="Images/activity.png"  height = "20px" align=center /> or <img src="Images/sending.png"  height = "20px" align=center /> 
@@ -31,4 +31,3 @@ There are 4 status of transaction :
     2. Click the transaction which you would like to overview
     3. Click "<img src="Images/activity-insight.png"  height = "20px" align=center /><font color=#1976D2 >DappName</font>"
 
-> Only if the DApp provides the link to check the transaction.

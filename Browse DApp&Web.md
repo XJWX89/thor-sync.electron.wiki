@@ -1,4 +1,4 @@
-Sync is providing a seamless experience for end-users and developer ,it's easy to connect to websites but also decentralize application (DApps). Once the Sync is opened, it will automatically connect to the built-in node.  
+Sync is providing a seamless experience for users and developers ,it's easy to connect to websites but also decentralize application (DApps). Once the Sync is opened, it will automatically connect to the built-in node.  
 
 Official Build : `Mainnet`  / Dev Build : `Testnet`
 
