@@ -1,4 +1,3 @@
-# Download & Install Sync
 ## Install Sync on Windows
 1. [Download the installation file](https://github.com/vechain/thor-sync.electron/releases)
 2. If prompted, click **Run** or **Save**.

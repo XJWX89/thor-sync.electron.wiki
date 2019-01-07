@@ -1,7 +1,6 @@
-# Activity 
-You can view all signed activity for your transactions and certificates, you can also reveal the transaction in an DApp or built-in explorer(Insight).
+You can view all signed Activities for your transactions and certificates, you can also reveal the transaction in an DApp or built-in explorer(Insight).
 
-##  Activity Overview
+##  Activities Overview
 1. At top right ,click  <img src="Images/activity.png"  height = "20px" align=center /> or <img src="Images/sending.png"  height = "20px" align=center /> 
 2. The list will show all the signed transaction and certificates
 

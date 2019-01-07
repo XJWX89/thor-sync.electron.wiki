@@ -1,4 +1,3 @@
-# Report an Issue 
 Whether you've found an issue in with sync , here's how to report an issue.Thanks a ton for helping make Sync better!
 
 ## Go to our issue tracker on GitHub 

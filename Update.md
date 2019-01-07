@@ -1,4 +1,3 @@
-# Update 
 Sync releases updates from time to time. Install the update version for feature, security fixes and improved software  stability.Sync can automatically update when a new version is release. 
 
 ## Check Update Manually 
