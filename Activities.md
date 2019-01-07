@@ -22,12 +22,12 @@ There are 4 status of transaction :
 1. **In Inishgt** 
     1. At top right ,click  <img src="Images/activity.png"  height = "20px" align=center /> or <img src="Images/sending.png"  height = "20px" align=center />
     2. Click the transaction which you would like to overview
-    3. Click transaction ID "<img src="Images/activity-app.png"  height = "20px" align=center /><font color=#1976D2 >0x123456…123456</font>"
+    3. Click transaction ID "<img src="Images/activity-app.png"  height = "20px" align=center />0x123456…123456"
 
 
 
 2. **In Dapp**
     1. At top right ,click  <img src="Images/activity.png"  height = "20px" align=center /> or <img src="Images/sending.png"  height = "20px" align=center />
     2. Click the transaction which you would like to overview
-    3. Click "<img src="Images/activity-insight.png"  height = "20px" align=center /><font color=#1976D2 >DappName</font>"
+    3. Click "<img src="Images/activity-insight.png"  height = "20px" align=center />DappName"
 
